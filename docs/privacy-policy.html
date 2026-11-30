@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>bztami — سياسة الخصوصية | Privacy Policy | Politique de confidentialité</title>
+  <style>
+    :root {
+      --bg: #f6f8f7;
+      --card: #ffffff;
+      --text: #14221d;
+      --muted: #52635d;
+      --primary: #0b6e4f;
+      --primary-soft: #e6f4ee;
+      --border: #dce5e1;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1613;
+        --card: #16211d;
+        --text: #e9f1ed;
+        --muted: #9eb1a9;
+        --primary: #4fd1a5;
+        --primary-soft: #173429;
+        --border: #283932;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Arabic", Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      padding: 24px 16px 48px;
+    }
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+    }
+    .header {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 24px;
+      margin-bottom: 18px;
+    }
+    .brand {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 12px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--primary-soft);
+      color: var(--primary);
+      font-weight: 700;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+    }
+    .lang-tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-top: 16px;
+    }
+    .lang-btn {
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--text);
+      padding: 8px 16px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 0.92rem;
+    }
+    .lang-btn.active {
+      background: var(--primary);
+      color: #ffffff;
+      border-color: var(--primary);
+    }
+    @media (prefers-color-scheme: dark) {
+      .lang-btn.active { color: #092219; }
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px;
+      margin-bottom: 14px;
+    }
+    h1 { margin: 0 0 6px; font-size: 1.65rem; }
+    h2 { margin: 0 0 10px; font-size: 1.15rem; color: var(--primary); }
+    p { margin: 0 0 10px; color: var(--text); }
+    ul { margin: 6px 0 0; padding-inline-start: 20px; }
+    li { margin-bottom: 8px; }
+    .meta { color: var(--muted); font-size: 0.92rem; }
+    .lang-section { display: none; }
+    .lang-section.active { display: block; }
+    a { color: var(--primary); text-decoration: none; font-weight: 600; }
+    a:hover { text-decoration: underline; }
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.88rem;
+      margin-top: 24px;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <div class="brand">
+        <div>
+          <h1>bztami</h1>
+          <div class="meta">com.hmidani.bztami · Hmidani abdelilah</div>
+        </div>
+        <span class="badge">Local-First • Zero Ads • Zero Trackers</span>
+      </div>
+      <div class="lang-tabs" role="tablist" aria-label="Language">
+        <button class="lang-btn active" onclick="setLang('ar')" id="btn-ar">العربية</button>
+        <button class="lang-btn" onclick="setLang('en')" id="btn-en">English</button>
+        <button class="lang-btn" onclick="setLang('fr')" id="btn-fr">Français</button>
+      </div>
+    </div>
+
+    <!-- ARABIC -->
+    <section id="sec-ar" class="lang-section active" dir="rtl" lang="ar">
+      <div class="card">
+        <h2>1. نظرة عامة على الخصوصية</h2>
+        <p>تطبيق <strong>bztami</strong> هو تطبيق محاسبة شخصية وعائلية وإدارة أظرفة يعمل بمبدأ <strong>التخزين المحلي أولاً (Local-First)</strong>. لا يجمع المطور أي بيانات شخصية أو مالية، ولا يحتوي التطبيق على إعلانات أو مكتبات تتبع أو تحليلات.</p>
+        <p class="meta">تاريخ آخر تحديث: 2026</p>
+      </div>
+
+      <div class="card">
+        <h2>2. البيانات التي يدخلها المستخدم</h2>
+        <ul>
+          <li>جميع السجلات المالية (الحسابات، الأظرفة، المشتريات، الدخل، التحويلات، حسابات الزكاة، الفواتير والصور المرفقة) تُحفظ محلياً في قاعدة بيانات SQLite/Room ومجلد التطبيق الخاص على جهازك فقط.</li>
+          <li>بيانات قفل التطبيق (الرمز السري PIN) تُحفظ محلياً بصيغة تجزئة مملّحة (Salted Hash) ولا تُدرج في ملفات النسخ الاحتياطي.</li>
+          <li>قاعدة البيانات المالية وتفضيلات الخزنة المشفرة مستبعدة من النسخ الاحتياطي التلقائي غير المتحكم به للنظام (Android Auto Backup).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. الأذونات الاختيارية وسبب استخدامها</h2>
+        <ul>
+          <li><strong>الكاميرا (CAMERA):</strong> تُطلب فقط عند اختيار تصوير منتج أو فاتورة داخل التطبيق، وتبقى الصور محلية على جهازك.</li>
+          <li><strong>الموقع الجغرافي (FINE / COARSE LOCATION):</strong> يُطلب فقط عند رغبتك في تسجيل مكان الشراء؛ ولا يتم تتبع الموقع في الخلفية إطلاقاً.</li>
+          <li><strong>البصمة (USE_BIOMETRIC):</strong> تُستخدم اختيارياً لفتح قفل التطبيق عبر نظام الأمان في أندرويد دون الوصول إلى بيانات البصمة الخام.</li>
+          <li><strong>الإشعارات (POST_NOTIFICATIONS):</strong> لإرسال تنبيهات تجاوز حدود الأظرفة وحالة النسخ الاحتياطي المجدول.</li>
+          <li><strong>الإنترنت وحالة الشبكة (INTERNET / ACCESS_NETWORK_STATE):</strong> تُستخدم حصراً عند تفعيلك الاختياري للنسخ الاحتياطي نحو خادم <strong>Nextcloud (WebDAV)</strong> الخاص بك.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. النسخ الاحتياطي السحابي الاختياري عبر Nextcloud</h2>
+        <p>في حال ربط التطبيق بخادم <strong>Nextcloud</strong> الشخصي الخاص بك، يتم الاتصال مباشرة بين جهازك وخادمك عبر HTTPS (WebDAV)، وتُشفّر النسخ الاحتياطية باستخدام <strong>AES-256-GCM</strong> قبل الرفع. لا يملك المطور أي وصول إلى خادمك أو كلمة مرور التطبيق الخاصة بك، وتُحفظ بيانات الاتصال محلياً باستخدام تشفير Android KeyStore.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. التحكم بالبيانات وحذفها والتواصل</h2>
+        <p>يمكنك تصدير بياناتك في أي وقت بصيغ PDF أو CSV أو JSON أو نسخ احتياطية مشفرة، كما يمكنك حذف أي معاملة أو فصل خادم Nextcloud أو حذف جميع البيانات عبر إزالة التطبيق أو مسح بياناته من إعدادات أندرويد.</p>
+        <p>للاستفسار أو التواصل مع المطور: <strong>Hmidani abdelilah</strong> — <a href="https://github.com/hmidani-abdelilah" target="_blank" rel="noopener noreferrer">github.com/hmidani-abdelilah</a></p>
+      </div>
+    </section>
+
+    <!-- ENGLISH -->
+    <section id="sec-en" class="lang-section" dir="ltr" lang="en">
+      <div class="card">
+        <h2>1. Privacy Overview</h2>
+        <p><strong>bztami</strong> is a local-first personal and family double-entry accounting and envelope budgeting app. The developer does not collect, sell, or share any personal or financial data. The app contains no ads, no third-party analytics, and no behavioral tracking.</p>
+        <p class="meta">Last updated: 2026</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Data Stored on Your Device</h2>
+        <ul>
+          <li>All financial records (accounts, budget envelopes, purchases, income, transfers, Zakat profiles, and attached receipts/photos) are stored locally on your device in Room/SQLite and app-private storage.</li>
+          <li>Your optional PIN lock is stored locally using a salted cryptographic hash and is excluded from backup exports.</li>
+          <li>Sensitive financial databases and encrypted cloud vault preferences are excluded from Android cloud Auto Backup so you remain in full control via user-initiated encrypted backups.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Optional Permissions & Purpose</h2>
+        <ul>
+          <li><strong>Camera (CAMERA):</strong> Requested only when you choose to capture a product or receipt photo in-app. Captured media remains local on your device.</li>
+          <li><strong>Location (FINE / COARSE LOCATION):</strong> Requested only when you choose to tag a purchase location; never accessed in the background.</li>
+          <li><strong>Biometric (USE_BIOMETRIC):</strong> Optional app unlock delegated to Android's system BiometricPrompt; raw biometric data is never accessible to the app.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS):</strong> Used for optional envelope budget alerts and scheduled backup status notifications.</li>
+          <li><strong>Internet & Network State:</strong> Used strictly when you explicitly configure your own <strong>Nextcloud (WebDAV)</strong> server for backups or exchange-rate updates.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Optional Nextcloud (WebDAV) Sync</h2>
+        <p>If you choose to connect your personal Nextcloud server, backups are encrypted with <strong>AES-256-GCM</strong> and transmitted directly over HTTPS to the server you specify. Server credentials are stored locally encrypted with Android KeyStore. The developer has zero access to your server or backups.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Data Control, Deletion & Contact</h2>
+        <p>You can export your ledger anytime (PDF, UTF-8 CSV, JSON, or AES-256-GCM backup), disconnect Nextcloud, or permanently erase all local data by clearing app storage or uninstalling the app.</p>
+        <p>Developer contact: <strong>Hmidani abdelilah</strong> — <a href="https://github.com/hmidani-abdelilah" target="_blank" rel="noopener noreferrer">github.com/hmidani-abdelilah</a></p>
+      </div>
+    </section>
+
+    <!-- FRENCH -->
+    <section id="sec-fr" class="lang-section" dir="ltr" lang="fr">
+      <div class="card">
+        <h2>1. Aperçu de la confidentialité</h2>
+        <p><strong>bztami</strong> est une application de comptabilité personnelle et familiale en partie double et de gestion d'enveloppes budgétaires fonctionnant localement d'abord (Local-First). Le développeur ne collecte aucune donnée personnelle ou financière. L'application ne contient ni publicité ni traceur analytique.</p>
+        <p class="meta">Dernière mise à jour : 2026</p>
+      </div>
+
+      <div class="card">
+        <h2>2. Données stockées sur votre appareil</h2>
+        <ul>
+          <li>Toutes vos données financières (comptes, enveloppes, achats, revenus, virements, profils Zakat et justificatifs photo/PDF/CSV) sont stockées localement dans la base Room/SQLite et le stockage privé de l'application.</li>
+          <li>Le code PIN optionnel est enregistré localement sous forme de hachage salé (Salted Hash) et exclu des sauvegardes exportées.</li>
+          <li>La base financière et les préférences chiffrées du coffre cloud sont exclues de la sauvegarde automatique Android (Auto Backup).</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>3. Autorisations optionnelles</h2>
+        <ul>
+          <li><strong>Caméra (CAMERA) :</strong> Demandée uniquement lorsque vous prenez une photo de produit ou de reçu dans l'application.</li>
+          <li><strong>Localisation (FINE / COARSE LOCATION) :</strong> Utilisée uniquement sur votre action pour associer un lieu à un achat ; aucun suivi en arrière-plan.</li>
+          <li><strong>Biométrie (USE_BIOMETRIC) :</strong> Déverrouillage optionnel géré par le système Android BiometricPrompt.</li>
+          <li><strong>Notifications (POST_NOTIFICATIONS) :</strong> Alertes de dépassement d'enveloppe et statut des sauvegardes planifiées.</li>
+          <li><strong>Internet et état réseau :</strong> Utilisés uniquement si vous configurez votre propre serveur <strong>Nextcloud (WebDAV)</strong>.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>4. Sauvegarde cloud optionnelle via Nextcloud</h2>
+        <p>Si vous connectez votre serveur personnel Nextcloud, les sauvegardes sont chiffrées en <strong>AES-256-GCM</strong> avant envoi direct en HTTPS vers votre serveur. Vos identifiants sont protégés localement par Android KeyStore.</p>
+      </div>
+
+      <div class="card">
+        <h2>5. Contrôle des données et contact</h2>
+        <p>Vous pouvez exporter vos données à tout moment (PDF, CSV UTF-8, JSON ou sauvegarde chiffrée) et supprimer toutes les données locales en effaçant les données de l'application ou en la désinstallant.</p>
+        <p>Développeur : <strong>Hmidani abdelilah</strong> — <a href="https://github.com/hmidani-abdelilah" target="_blank" rel="noopener noreferrer">github.com/hmidani-abdelilah</a></p>
+      </div>
+    </section>
+
+    <footer>bztami · Personal Accounting &amp; Budget Envelopes · Hmidani abdelilah</footer>
+  </div>
+
+  <script>
+    function setLang(lang) {
+      ['ar', 'en', 'fr'].forEach(function(code) {
+        document.getElementById('sec-' + code).classList.toggle('active', code === lang);
+        document.getElementById('btn-' + code).classList.toggle('active', code === lang);
+      });
+      document.documentElement.lang = lang;
+      document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+    }
+  </script>
+</body>
+</html>
